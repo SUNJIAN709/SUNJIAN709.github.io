@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 工具实用合集</title>
+  <meta name="description" content="一名电商专业学生整理的 AI 工具导航。对话、绘画、视频、音频、编程和办公，每条都链到官方网站。">
+  <meta name="theme-color" content="#f3efe4">
+  <link rel="canonical" href="https://sunjian709.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="AI 工具实用合集">
+  <meta property="og:description" content="按使用场景整理的 AI 工具导航，只链接各产品官方网站。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sunjian709.github.io/">
+  <meta property="og:locale" content="zh_CN">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      var savedTheme = localStorage.getItem("theme");
+      if (savedTheme === "dark" || savedTheme === "light") {
+        document.documentElement.setAttribute("data-theme", savedTheme);
+      }
+    } catch (err) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#tools">跳到工具列表</a>
+  <header class="site-header">
+    <a class="brand" href="#top">
+      <span class="mark" aria-hidden="true">集</span>
+      <span>AI 工具实用合集</span>
+    </a>
+    <nav class="site-nav" aria-label="分类">
+      <a href="#chat">对话</a>
+      <a href="#image">图像</a>
+      <a href="#video">视频</a>
+      <a href="#audio">音频</a>
+      <a href="#code">编程</a>
+      <a href="#work">办公</a>
+    </nav>
+    <button class="theme-btn" id="theme" type="button" aria-pressed="false">深色</button>
+  </header>
+
+  <main id="top" class="wrap">
+    <section class="hero">
+      <div>
+        <p class="kicker">实用导航</p>
+        <h1>AI 工具<br>实用合集</h1>
+        <p class="lede">给还在货比三家的人一份能直接点开的清单。作者是一名电商专业学生，按自己会用到的场景，把对话、绘画、视频、音频、编程和办公工具收在一起。每条都链到官方网站。</p>
+        <ul class="hero-meta">
+          <li>6 个分类</li>
+          <li>36 个官方入口</li>
+          <li>核对于 2026 年 12 月</li>
+        </ul>
+      </div>
+      <nav class="toc" aria-label="目录">
+        <p class="toc-label">目录</p>
+        <ol>
+          <li><a href="#chat"><span class="toc-no">01</span><span class="toc-name">对话 / 大模型</span><em>9</em></a></li>
+          <li><a href="#image"><span class="toc-no">02</span><span class="toc-name">AI 绘画 / 图像</span><em>7</em></a></li>
+          <li><a href="#video"><span class="toc-no">03</span><span class="toc-name">AI 视频</span><em>6</em></a></li>
+          <li><a href="#audio"><span class="toc-no">04</span><span class="toc-name">AI 音频 / 音乐</span><em>4</em></a></li>
+          <li><a href="#code"><span class="toc-no">05</span><span class="toc-name">AI 编程</span><em>5</em></a></li>
+          <li><a href="#work"><span class="toc-no">06</span><span class="toc-name">效率 / 办公</span><em>5</em></a></li>
+        </ol>
+      </nav>
+    </section>
+
+    <div class="toolbar" id="tools">
+      <label class="search">
+        <span class="sr-only">搜索工具</span>
+        <input id="search" type="search" placeholder="搜索名称或用途，例如 可灵、配音、PPT" autocomplete="off" enterkeyhint="search">
+        <kbd aria-hidden="true">/</kbd>
+      </label>
+      <div class="chips" role="group" aria-label="按分类筛选">
+        <button class="chip is-on" type="button" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-cat="chat" aria-pressed="false">对话</button>
+        <button class="chip" type="button" data-cat="image" aria-pressed="false">图像</button>
+        <button class="chip" type="button" data-cat="video" aria-pressed="false">视频</button>
+        <button class="chip" type="button" data-cat="audio" aria-pressed="false">音频</button>
+        <button class="chip" type="button" data-cat="code" aria-pressed="false">编程</button>
+        <button class="chip" type="button" data-cat="work" aria-pressed="false">办公</button>
+      </div>
+      <p class="result-line"><span id="count">共 36 个工具</span><span>只链到官网</span></p>
+    </div>
+
+    <p class="empty" id="empty" hidden>没有匹配的工具。换个词，或切回「全部」。</p>
+
+    <section class="category" id="chat" data-cat="chat">
+      <header class="section-head">
+        <p class="sec-no">01</p>
+        <div>
+          <h2>对话 / 大模型</h2>
+          <p>打开就能聊的通用助手，海外和国内都收在这里。</p>
+        </div>
+      </header>
+      <div class="grid">
+        <article class="card" data-cat="chat" data-keywords="chatgpt openai 对话 写作">
+          <div class="card-top"><h3>ChatGPT</h3></div>
+          <p>OpenAI 的对话助手，写文案、改翻译、拆数据和看图都很常用。</p>
+          <span class="host">chatgpt.com</span>
+          <a class="go" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">打开 ChatGPT 官网</a>
+        </article>
+        <article class="card" data-cat="chat" data-keywords="claude anthropic 长文">
+          <div class="card-top"><h3>Claude</h3></div>
+          <p>Anthropic 的对话模型，长文阅读和仔细改稿比较稳。</p>
+          <span class="host">claude.ai</span>
+          <a class="go" href="https://claude.ai/" target="_blank" rel="noopener noreferrer">打开 Claude 官网</a>
+        </article>
+        <article class="card" data-cat="chat" data-keywords="grok xai x.ai">
+          <div class="card-top"><h3>Grok</h3></div>
+          <p>xAI 的对话助手，回答时可以带到 X 上的最新讨论。</p>
+          <span class="host">grok.com</span>
+          <a class="go" href="https://grok.com/" target="_blank" rel="noopener noreferrer">打开 Grok 官网</a>
+        </article>
+        <article class="card" data-cat="chat" data-keywords="gemini google bard">
+          <div class="card-top"><h3>Gemini</h3></div>
+          <p>Google 的多模态助手，查资料、读图和改文档都很方便。</p>
+          <span class="host">gemini.google.com</span>
+          <a class="go" href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer">打开 Gemini 官网</a>
+        </article>
+        <article class="card" data-cat="chat" data-keywords="deepseek 深度求索">
+          <div class="card-top"><h3>DeepSeek</h3></div>
+          <p>深度求索的对话与推理模型，中文体验完整，适合当日常主力。</p>
+          <span class="host">deepseek.com</span>
+          <a class="go" href="https://www.deepseek.com/" target="_blank" rel="noopener noreferrer">打开 DeepSeek 官网</a>
+        </article>
+        <article class="card" data-cat="chat" data-keywords="kimi moonshot 月之暗面 长文本">
+          <div class="card-top"><h3>Kimi</h3></div>
+          <p>月之暗面的长文本助手，论文、合同和长报告可以直接丢进去。</p>
+          <span class="host">kimi.com</span>
+          <a class="go" href="https://www.kimi.com/" target="_blank" rel="noopener noreferrer">打开 Kimi 官网</a>
+        </article>
+        <article class="card" data-cat="chat" data-keywords="通义千问 千问 qwen 阿里 tongyi">
+          <div class="card-top"><h3>通义千问</h3></div>
+          <p>阿里的中文助手，官网现名「千问」，问答和文档处理都有。</p>
+          <span class="host">qianwen.com</span>
+          <a class="go" href="https://www.qianwen.com/" target="_blank" rel="noopener noreferrer">打开通义千问官网</a>
+        </article>
+        <article class="card" data-cat="chat" data-keywords="文心一言 文心 百度 yiyan ernie">
+          <div class="card-top"><h3>文心一言</h3></div>
+          <p>百度文心助手，原「一言」，适合中文搜索、写作和学习。</p>
+          <span class="host">wenxin.baidu.com</span>
+          <a class="go" href="https://wenxin.baidu.com/" target="_blank" rel="noopener noreferrer">打开文心一言官网</a>
+        </article>
+        <article class="card" data-cat="chat" data-keywords="mistral le chat">
+          <div class="card-top"><h3>Mistral</h3></div>
+          <p>欧洲实验室 Mistral 的对话产品 Le Chat，界面轻、响应快。</p>
+          <span class="host">chat.mistral.ai</span>
+          <a class="go" href="https://chat.mistral.ai/" target="_blank" rel="noopener noreferrer">打开 Mistral 官网</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="category" id="image" data-cat="image">
+      <header class="section-head">
+        <p class="sec-no">02</p>
+        <div>
+          <h2>AI 绘画 / 图像</h2>
+          <p>出图、改图和概念设计。国内产品优先给国内站。</p>
+        </div>
+      </header>
+      <div class="grid">
+        <article class="card" data-cat="image" data-keywords="midjourney 海报 画图">
+          <div class="card-top"><h3>Midjourney</h3></div>
+          <p>画风完整、质感强，出概念图和海报很常见。</p>
+          <span class="host">midjourney.com</span>
+          <a class="go" href="https://www.midjourney.com/" target="_blank" rel="noopener noreferrer">打开 Midjourney 官网</a>
+        </article>
+        <article class="card" data-cat="image" data-keywords="stable diffusion stability sd 开源">
+          <div class="card-top"><h3>Stable Diffusion</h3></div>
+          <p>开源图像模型的代表，可本地部署，官网是 Stability AI。</p>
+          <span class="host">stability.ai</span>
+          <a class="go" href="https://stability.ai/" target="_blank" rel="noopener noreferrer">打开 Stable Diffusion 官网</a>
+        </article>
+        <article class="card" data-cat="image" data-keywords="即梦 dreamina 字节 jimeng 剪映">
+          <div class="card-top"><h3>即梦 Dreamina</h3></div>
+          <p>字节跳动的图像与视频创作平台，国内打开即梦即可生成。</p>
+          <span class="host">jimeng.jianying.com</span>
+          <a class="go" href="https://jimeng.jianying.com/" target="_blank" rel="noopener noreferrer">打开即梦官网</a>
+        </article>
+        <article class="card" data-cat="image" data-keywords="dall-e dalle dall·e openai 画图">
+          <div class="card-top"><h3>DALL·E</h3></div>
+          <p>OpenAI 的绘图模型。日常作图多在 ChatGPT 里，这里是官方介绍页。</p>
+          <span class="host">openai.com</span>
+          <a class="go" href="https://openai.com/index/dall-e-3/" target="_blank" rel="noopener noreferrer">打开 DALL·E 官网</a>
+        </article>
+        <article class="card" data-cat="image" data-keywords="flux black forest labs bfl">
+          <div class="card-top"><h3>Flux</h3></div>
+          <p>Black Forest Labs 的 FLUX 模型，细节和文字渲染表现突出。</p>
+          <span class="host">bfl.ai</span>
+          <a class="go" href="https://bfl.ai/" target="_blank" rel="noopener noreferrer">打开 Flux 官网</a>
+        </article>
+        <article class="card" data-cat="image" data-keywords="可灵 kling 快手 图像">
+          <div class="card-top"><h3>可灵 Kling</h3></div>
+          <p>快手可灵也能出图，和视频生成在同一个官网。</p>
+          <span class="host">kling.ai</span>
+          <a class="go" href="https://kling.ai/" target="_blank" rel="noopener noreferrer">打开可灵官网</a>
+        </article>
+        <article class="card" data-cat="image" data-keywords="leonardo 设计 游戏">
+          <div class="card-top"><h3>Leonardo</h3></div>
+          <p>偏设计和游戏概念的绘图台，控制和后期都比较细。</p>
+          <span class="host">leonardo.ai</span>
+          <a class="go" href="https://leonardo.ai/" target="_blank" rel="noopener noreferrer">打开 Leonardo 官网</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="category" id="video" data-cat="video">
+      <header class="section-head">
+        <p class="sec-no">03</p>
+        <div>
+          <h2>AI 视频</h2>
+          <p>文生视频和图生视频。Sora 已停止服务，卡片上单独标出。</p>
+        </div>
+      </header>
+      <div class="grid">
+        <article class="card is-retired" data-cat="video" data-keywords="sora openai 停服 视频">
+          <div class="card-top"><h3>Sora</h3><span class="badge">已停服</span></div>
+          <p>OpenAI 曾推出的视频产品。网页和 App 已于 2026 年 4 月停止服务。</p>
+          <span class="host">openai.com</span>
+          <a class="go" href="https://openai.com/index/sora-2/" target="_blank" rel="noopener noreferrer">查看 Sora 官方说明</a>
+        </article>
+        <article class="card" data-cat="video" data-keywords="runway runwayml 视频 编辑">
+          <div class="card-top"><h3>Runway</h3></div>
+          <p>做镜头、换背景和生成短片的专业视频工具。</p>
+          <span class="host">runway.com</span>
+          <a class="go" href="https://runway.com/" target="_blank" rel="noopener noreferrer">打开 Runway 官网</a>
+        </article>
+        <article class="card" data-cat="video" data-keywords="可灵 kling 快手 视频">
+          <div class="card-top"><h3>可灵 Kling</h3></div>
+          <p>快手可灵，文生视频和图生视频，国内可以直接用。</p>
+          <span class="host">kling.ai</span>
+          <a class="go" href="https://kling.ai/" target="_blank" rel="noopener noreferrer">打开可灵官网</a>
+        </article>
+        <article class="card" data-cat="video" data-keywords="pika 短视频">
+          <div class="card-top"><h3>Pika</h3></div>
+          <p>上手简单的短视频生成，适合把一张图做成动态。</p>
+          <span class="host">pika.art</span>
+          <a class="go" href="https://pika.art/" target="_blank" rel="noopener noreferrer">打开 Pika 官网</a>
+        </article>
+        <article class="card" data-cat="video" data-keywords="luma dream machine ray agents">
+          <div class="card-top"><h3>Luma Dream Machine</h3></div>
+          <p>原 Dream Machine，现为 Luma 的创作台，用来做视频和图像。</p>
+          <span class="host">lumalabs.ai</span>
+          <a class="go" href="https://lumalabs.ai/" target="_blank" rel="noopener noreferrer">打开 Luma 官网</a>
+        </article>
+        <article class="card" data-cat="video" data-keywords="即梦 dreamina jimeng 视频">
+          <div class="card-top"><h3>即梦</h3></div>
+          <p>字节即梦的视频生成，和即梦图像是同一个入口。</p>
+          <span class="host">jimeng.jianying.com</span>
+          <a class="go" href="https://jimeng.jianying.com/" target="_blank" rel="noopener noreferrer">打开即梦官网</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="category" id="audio" data-cat="audio">
+      <header class="section-head">
+        <p class="sec-no">04</p>
+        <div>
+          <h2>AI 音频 / 音乐</h2>
+          <p>写歌、做旁白，以及短视频里的配音。</p>
+        </div>
+      </header>
+      <div class="grid">
+        <article class="card" data-cat="audio" data-keywords="suno 歌曲 音乐">
+          <div class="card-top"><h3>Suno</h3></div>
+          <p>输入风格和歌词，生成一首带人声的歌。</p>
+          <span class="host">suno.com</span>
+          <a class="go" href="https://suno.com/" target="_blank" rel="noopener noreferrer">打开 Suno 官网</a>
+        </article>
+        <article class="card" data-cat="audio" data-keywords="udio 音乐 曲风">
+          <div class="card-top"><h3>Udio</h3></div>
+          <p>另一款文字生音乐工具，适合试不同曲风。</p>
+          <span class="host">udio.com</span>
+          <a class="go" href="https://www.udio.com/" target="_blank" rel="noopener noreferrer">打开 Udio 官网</a>
+        </article>
+        <article class="card" data-cat="audio" data-keywords="elevenlabs 配音 语音 克隆">
+          <div class="card-top"><h3>ElevenLabs</h3></div>
+          <p>做旁白和配音的语音合成，也支持声音克隆。</p>
+          <span class="host">elevenlabs.io</span>
+          <a class="go" href="https://elevenlabs.io/" target="_blank" rel="noopener noreferrer">打开 ElevenLabs 官网</a>
+        </article>
+        <article class="card" data-cat="audio" data-keywords="剪映 capcut 配音 字幕 抖音">
+          <div class="card-top"><h3>剪映 CapCut</h3></div>
+          <p>剪映里的 AI 配音和字幕，做口播很直接。海外版是 CapCut。</p>
+          <span class="host">capcut.cn</span>
+          <a class="go" href="https://www.capcut.cn/" target="_blank" rel="noopener noreferrer">打开剪映官网</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="category" id="code" data-cat="code">
+      <header class="section-head">
+        <p class="sec-no">05</p>
+        <div>
+          <h2>AI 编程</h2>
+          <p>写代码的编辑器和助手。Windsurf 已更名为 Devin Desktop。</p>
+        </div>
+      </header>
+      <div class="grid">
+        <article class="card" data-cat="code" data-keywords="cursor 编辑器 ide">
+          <div class="card-top"><h3>Cursor</h3></div>
+          <p>能读整个项目再改代码的 AI 编辑器。</p>
+          <span class="host">cursor.com</span>
+          <a class="go" href="https://cursor.com/" target="_blank" rel="noopener noreferrer">打开 Cursor 官网</a>
+        </article>
+        <article class="card" data-cat="code" data-keywords="github copilot 补全">
+          <div class="card-top"><h3>GitHub Copilot</h3></div>
+          <p>装在编辑器里的补全和对话，和 GitHub 仓库绑在一起。</p>
+          <span class="host">github.com/features/copilot</span>
+          <a class="go" href="https://github.com/features/copilot" target="_blank" rel="noopener noreferrer">打开 GitHub Copilot 官网</a>
+        </article>
+        <article class="card" data-cat="code" data-keywords="windsurf devin desktop codeium cognition">
+          <div class="card-top"><h3>Windsurf</h3></div>
+          <p>原 Windsurf 编辑器，2026 年起更名为 Devin Desktop，继续用来写代码。</p>
+          <span class="host">devin.ai/desktop</span>
+          <a class="go" href="https://devin.ai/desktop" target="_blank" rel="noopener noreferrer">打开 Windsurf 官网</a>
+        </article>
+        <article class="card" data-cat="code" data-keywords="v0 vercel 界面 前端">
+          <div class="card-top"><h3>v0</h3></div>
+          <p>Vercel 的界面生成工具，用对话先做出能看的网页。</p>
+          <span class="host">v0.app</span>
+          <a class="go" href="https://v0.app/" target="_blank" rel="noopener noreferrer">打开 v0 官网</a>
+        </article>
+        <article class="card" data-cat="code" data-keywords="replit 在线 编程">
+          <div class="card-top"><h3>Replit</h3></div>
+          <p>打开浏览器就能写和运行程序，自带 AI 助手。</p>
+          <span class="host">replit.com</span>
+          <a class="go" href="https://replit.com/" target="_blank" rel="noopener noreferrer">打开 Replit 官网</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="category" id="work" data-cat="work">
+      <header class="section-head">
+        <p class="sec-no">06</p>
+        <div>
+          <h2>效率 / 办公</h2>
+          <p>搜资料、做 PPT、整理笔记，以及中文办公助手。</p>
+        </div>
+      </header>
+      <div class="grid">
+        <article class="card" data-cat="work" data-keywords="notion ai 笔记 文档">
+          <div class="card-top"><h3>Notion AI</h3></div>
+          <p>写在 Notion 文档里的 AI，用来总结、改写和整理笔记。</p>
+          <span class="host">notion.com/product/ai</span>
+          <a class="go" href="https://www.notion.com/product/ai" target="_blank" rel="noopener noreferrer">打开 Notion AI 官网</a>
+        </article>
+        <article class="card" data-cat="work" data-keywords="gamma ppt 演示 幻灯片">
+          <div class="card-top"><h3>Gamma</h3></div>
+          <p>用一份大纲生成演示文稿，适合快速做 PPT。</p>
+          <span class="host">gamma.app</span>
+          <a class="go" href="https://gamma.app/" target="_blank" rel="noopener noreferrer">打开 Gamma 官网</a>
+        </article>
+        <article class="card" data-cat="work" data-keywords="讯飞星火 科大讯飞 语音 spark">
+          <div class="card-top"><h3>讯飞星火</h3></div>
+          <p>科大讯飞的中文助手，语音输入和办公问答比较顺手。</p>
+          <span class="host">xinghuo.xfyun.cn</span>
+          <a class="go" href="https://xinghuo.xfyun.cn/" target="_blank" rel="noopener noreferrer">打开讯飞星火官网</a>
+        </article>
+        <article class="card" data-cat="work" data-keywords="perplexity 搜索 出处">
+          <div class="card-top"><h3>Perplexity</h3></div>
+          <p>会给出处的 AI 搜索，查资料时比纯聊天更合适。</p>
+          <span class="host">perplexity.ai</span>
+          <a class="go" href="https://www.perplexity.ai/" target="_blank" rel="noopener noreferrer">打开 Perplexity 官网</a>
+        </article>
+        <article class="card" data-cat="work" data-keywords="napkin 图示 信息图 笔记">
+          <div class="card-top"><h3>Napkin</h3></div>
+          <p>把一段文字整理成图示，方便放进方案和汇报。</p>
+          <span class="host">napkin.ai</span>
+          <a class="go" href="https://www.napkin.ai/" target="_blank" rel="noopener noreferrer">打开 Napkin 官网</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div>
+        <h2>关于这份清单</h2>
+        <p>作者是一名电商专业学生，平时要写详情、做图、剪视频、查竞品。这份合集只留自己会打开的工具，并按场景而不是按公司来排。更名和停服写在卡片上，避免点进去才发现产品已经换了名字。</p>
+      </div>
+      <div>
+        <h2>收录原则</h2>
+        <p>每条链接都是该产品的官方域名。不收录套壳中转、导航站镜像或来路不明的「免费镜像」。条目核对于 2026 年 12 月，之后以各官网为准。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>AI 工具实用合集 · 一名电商专业学生整理</p>
+    <p><a href="https://github.com/SUNJIAN709">GitHub · SUNJIAN709</a></p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
