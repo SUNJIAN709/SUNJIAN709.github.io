@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suhui · AI-assisted parametric CAD</title>
+  <meta name="description" content="Suhui (溯回) is an early-stage AI-for-CAD startup. Public Preview workbench turns engineering specs into editable parametric geometry, DXF drawings, and OpenSCAD.">
+  <meta property="og:title" content="Suhui · AI-assisted parametric CAD">
+  <meta property="og:description" content="Early Access workbench for parametric 2D/3D CAD, engineering drawings, and DXF / OpenSCAD export.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://suhui.me/">
+  <meta property="og:image" content="https://suhui.me/assets/logo.svg">
+  <link rel="canonical" href="https://suhui.me/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body data-page="home">
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="Suhui 溯回"></a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" data-nav>
+        <a href="index.html" data-i18n="navProduct">Product</a>
+        <a href="studio.html" data-i18n="navStudio">Workbench</a>
+        <a href="docs.html" data-i18n="navDocs">Docs</a>
+        <a href="pricing.html" data-i18n="navPricing">Pricing</a>
+        <a href="about.html" data-i18n="navAbout">About</a>
+      </nav>
+      <div class="header-actions">
+        <button class="lang-toggle" type="button" data-lang-toggle data-i18n="lang">中文</button>
+        <a class="btn btn-primary" href="studio.html" data-i18n="navCta">Open Workbench</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="wrap hero">
+      <div>
+        <div class="kicker"><span class="badge">Public Preview</span> Early Access</div>
+        <div data-lang-block="en">
+          <h1>From engineering specs to editable parametric CAD.</h1>
+          <p class="lead">Suhui (溯回) is an early-stage AI-for-CAD project. The Public Preview Workbench turns natural-language dimensions and part presets into parametric 2D/3D geometry, dimensioned drawings, DXF blueprints, and OpenSCAD — entirely in the browser.</p>
+        </div>
+        <div data-lang-block="zh" hidden>
+          <h1>从工程规格到可编辑的参数化 CAD。</h1>
+          <p class="lead">溯回（Suhui）是一个早期 AI CAD 项目。公开预览工作台可在浏览器中把自然语言尺寸与零件预设转为参数化二/三维几何、尺寸图、DXF 图纸和 OpenSCAD。</p>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-copper" href="studio.html">Try the Workbench</a>
+          <a class="btn btn-line" href="mailto:sunjian@suhui.me?subject=Suhui%20Early%20Access">Request Early Access</a>
+        </div>
+        <div class="meta-row">
+          <span>Client-side preview engine</span>
+          <span>DXF · SVG · OpenSCAD</span>
+          <span>No account required</span>
+        </div>
+      </div>
+      <aside class="preview-card">
+        <div class="preview-toolbar">
+          <button class="chip is-active" type="button" data-home-preset="faceplate">Faceplate</button>
+          <button class="chip" type="button" data-home-preset="bracket">Bracket</button>
+          <button class="chip" type="button" data-home-preset="coupler">Coupler</button>
+          <button class="chip" type="button" data-home-preset="gear">Gear blank</button>
+          <button class="chip" type="button" data-home-preset="gusset">Gusset</button>
+        </div>
+        <svg id="home-preview" class="view-2d" aria-label="Live blueprint preview"></svg>
+        <div class="field">
+          <label for="home-prompt">Natural-language spec</label>
+          <input id="home-prompt" type="text" value="120mm x 80mm plate with 4 M6 corner holes and 24mm center bore">
+        </div>
+        <div class="preview-toolbar">
+          <button class="btn btn-primary" type="button" id="home-apply">Update preview</button>
+          <a class="btn btn-line" href="studio.html">Open full Workbench</a>
+        </div>
+        <p class="preview-note" id="home-parse-notes">Preview uses the same client-side parser and geometry engine as the Workbench.</p>
+      </aside>
+    </section>
+
+    <section class="wrap section" id="capabilities">
+      <div class="section-head">
+        <div class="kicker">Capabilities</div>
+        <h2>Built around parametric parts, not disposable pictures.</h2>
+        <p class="lead">The current Public Preview focuses on a working browser CAD loop. Cloud inference, richer drawing automation, and team workflows are Early Access directions — described here as product architecture, not as a live hosted API.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-line">01</div>
+          <h3>Prompt-to-Parametric CAD</h3>
+          <p>Describe a plate, bracket, coupler, gear blank, or gusset. The preview parser extracts envelope, holes, bore, fillet, and material, then rebuilds editable parameters and geometry.</p>
+        </article>
+        <article class="card">
+          <div class="icon-line">02</div>
+          <h3>Engineering drawing &amp; dimensioning</h3>
+          <p>The Workbench draws a technical 2D view with grid, centerlines, hole marks, and dimension arrows, plus a drag-to-rotate isometric solid.</p>
+        </article>
+        <article class="card">
+          <div class="icon-line">03</div>
+          <h3>DFM rule checks</h3>
+          <p>Preview checks flag thin stock, tight hole-to-edge distance, bore clearance, and fillet limits on the current part. These are geometric checks, not a certified manufacturing review.</p>
+        </article>
+        <article class="card">
+          <div class="icon-line">04</div>
+          <h3>BOM &amp; spec extraction</h3>
+          <p>Each rebuild produces a live parameter summary, estimated mass from computed volume and material density, and a simple bill of materials for the current part.</p>
+        </article>
+        <article class="card">
+          <div class="icon-line">05</div>
+          <h3>Cloud Inference API architecture</h3>
+          <p>The intended service shape is a parametric job API: spec in, constrained CAD model out, then DXF / SVG / OpenSCAD artifacts. See the docs for the preview schema. Hosted inference is not generally available yet.</p>
+        </article>
+        <article class="card">
+          <div class="icon-line">06</div>
+          <h3>Honest Early Access</h3>
+          <p>Suhui is in Public Preview. There is no checkout, no fabricated customer list, and no claim of production CAD certification. Feedback goes to <a href="mailto:sunjian@suhui.me">sunjian@suhui.me</a>.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" id="early-access">
+      <div class="callout">
+        <div>
+          <div class="kicker" style="color:#9fd0d8">Early Access / Waitlist</div>
+          <h2>Tell us the parts you actually need to draw.</h2>
+          <p>Write to <a href="mailto:sunjian@suhui.me">sunjian@suhui.me</a> with the part family, typical envelope, and the CAD tools you export to. This site has no form backend; email is the contact path.</p>
+        </div>
+        <div>
+          <p>GitHub: <a href="https://github.com/SUNJIAN709">github.com/SUNJIAN709</a></p>
+          <p><a class="btn btn-primary" href="mailto:sunjian@suhui.me?subject=Suhui%20Early%20Access">Email Early Access</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <strong>Suhui · 溯回</strong>
+        <p data-i18n="footerTag">Early-stage AI-for-CAD. Public Preview.</p>
+      </div>
+      <div>
+        <strong data-i18n="footerContact">Contact</strong>
+        <p><a href="mailto:sunjian@suhui.me">sunjian@suhui.me</a><br><a href="https://github.com/SUNJIAN709">github.com/SUNJIAN709</a></p>
+      </div>
+      <div>
+        <strong data-i18n="footerLegal">Legal</strong>
+        <p><a href="privacy.html" data-i18n="privacy">Privacy</a> · <a href="terms.html" data-i18n="terms">Terms</a> · <a href="docs.html">Docs</a></p>
+        <p>© <span data-year></span> Suhui</p>
+      </div>
+    </div>
+  </footer>
+  <script type="module" src="assets/js/site.js"></script>
+  <script type="module" src="assets/js/preview.js"></script>
+</body>
+</html>
