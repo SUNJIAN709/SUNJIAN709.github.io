@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Workbench · Suhui CAD Public Preview</title>
+  <meta name="description" content="Suhui browser Workbench: parametric CAD presets, natural-language parser, 2D blueprint, 3D preview, and DXF / SVG / OpenSCAD export.">
+  <meta property="og:title" content="Suhui Workbench">
+  <meta property="og:description" content="Client-side parametric CAD preview with DXF, SVG, and OpenSCAD export.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://suhui.me/studio.html">
+  <link rel="canonical" href="https://suhui.me/studio.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body data-page="studio">
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="Suhui 溯回"></a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" data-nav>
+        <a href="index.html" data-i18n="navProduct">Product</a>
+        <a href="studio.html" data-i18n="navStudio">Workbench</a>
+        <a href="docs.html" data-i18n="navDocs">Docs</a>
+        <a href="pricing.html" data-i18n="navPricing">Pricing</a>
+        <a href="about.html" data-i18n="navAbout">About</a>
+      </nav>
+      <div class="header-actions">
+        <button class="lang-toggle" type="button" data-lang-toggle data-i18n="lang">中文</button>
+        <a class="btn btn-copper" href="index.html#early-access">Early Access</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="studio-shell">
+    <aside class="studio-panel">
+      <p class="kicker">Public Preview</p>
+      <h1>Parametric Workbench</h1>
+      <p class="hint">Runs locally in your browser. The prompt box is a client-side parser, not a hosted model call.</p>
+
+      <div class="field">
+        <label>Part preset</label>
+        <div class="preset-row" id="preset-row"></div>
+      </div>
+
+      <div class="field">
+        <label for="prompt">Natural-language spec</label>
+        <textarea id="prompt">120mm x 80mm plate with 4 M6 corner holes and 24mm center bore</textarea>
+        <button type="button" id="apply-prompt" class="btn btn-copper" style="margin-top:8px;width:100%">Apply prompt</button>
+        <p class="parse-notes" id="parse-notes">Try: “90mm flange coupler with 20mm bore and 6 M6 holes”.</p>
+      </div>
+
+      <div id="param-fields"></div>
+
+      <div class="field">
+        <label for="material">Material</label>
+        <select id="material"></select>
+      </div>
+
+      <div class="field">
+        <label>Export</label>
+        <div class="export-row">
+          <button type="button" id="export-dxf">DXF R12</button>
+          <button type="button" id="export-svg">SVG drawing</button>
+          <button type="button" id="export-scad">OpenSCAD</button>
+        </div>
+      </div>
+    </aside>
+
+    <section class="studio-stage">
+      <div class="studio-views">
+        <div class="view-frame">
+          <h2>2D BLUEPRINT</h2>
+          <svg id="view2d" class="view-2d" aria-label="2D technical drawing"></svg>
+        </div>
+        <div class="view-frame">
+          <h2>3D PREVIEW · DRAG TO ROTATE</h2>
+          <canvas id="view3d" aria-label="3D isometric preview"></canvas>
+        </div>
+      </div>
+      <div class="summary-grid">
+        <div class="panel-lite">
+          <h2>Live parameters</h2>
+          <div id="param-summary"></div>
+        </div>
+        <div class="panel-lite">
+          <h2>DFM preview checks</h2>
+          <div class="dfm-list" id="dfm-list"></div>
+        </div>
+        <div class="panel-lite" style="grid-column:1/-1">
+          <h2>BOM &amp; spec extraction</h2>
+          <div class="bom-table" id="bom-table"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <strong>Suhui · 溯回</strong>
+        <p data-i18n="footerTag">Early-stage AI-for-CAD. Public Preview.</p>
+      </div>
+      <div>
+        <strong data-i18n="footerContact">Contact</strong>
+        <p><a href="mailto:sunjian@suhui.me">sunjian@suhui.me</a><br><a href="https://github.com/SUNJIAN709">github.com/SUNJIAN709</a></p>
+      </div>
+      <div>
+        <strong data-i18n="footerLegal">Legal</strong>
+        <p><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="docs.html">Docs</a></p>
+      </div>
+    </div>
+  </footer>
+  <script type="module" src="assets/js/site.js"></script>
+  <script type="module" src="assets/js/studio.js"></script>
+</body>
+</html>
